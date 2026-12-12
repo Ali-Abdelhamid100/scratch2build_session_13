@@ -1,1 +1,12 @@
-
+{
+  "name": "scratch2build-session-13-minitask",
+  "version": "1.0.0",
+  "description": "Session 13 Diagnostic Mini-Task: Express.js JSON Endpoint & Middleware Diagnostic",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
